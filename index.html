@@ -51,6 +51,14 @@
     text-shadow:0 0 34px rgba(212,175,55,.12);
   }
   .site-tagline{text-align:center;color:var(--muted);font-size:17px;margin-top:6px}
+  .apps{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px;align-items:stretch}
+  .app-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 16px;text-align:center;display:flex;flex-direction:column}
+  .app-card .icon{font-size:40px;line-height:1.4}
+  .app-card h2{margin:6px 0 2px;font-size:30px}
+  .app-card p{color:var(--muted);font-size:15.5px;line-height:1.85;flex:1}
+  .app-card .btn{font-size:19px;padding:13px 18px;margin-top:14px;width:100%}
+  .app-card .meta{font-size:14px;margin-top:10px}
+  @media (max-width:380px){.apps{grid-template-columns:1fr}}
   .app-title{
     text-align:center;font-size:clamp(64px,16vw,112px);line-height:1.25;font-weight:800;margin-top:10px;
     background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,var(--gold-dim));
@@ -119,6 +127,23 @@
     <div class="ornament" aria-hidden="true">✦ ✦ ✦</div>
     <h1>Ahmed Alaa Software</h1>
     <p class="site-tagline">برامج احمد علاء</p>
+
+    <div class="apps">
+      <div class="app-card">
+        <div class="icon" aria-hidden="true">📖</div>
+        <h2>رتل</h2>
+        <p>رفيقك اليومي مع القرآن الكريم</p>
+        <a class="btn" href="https://rattil-app.github.io/rattil-updates/rattil-v28.apk" download>⬇ تنزيل رتل</a>
+        <p class="meta">الإصدار 2.8 • لأندرويد</p>
+      </div>
+      <div class="app-card">
+        <div class="icon" aria-hidden="true">💊</div>
+        <h2>صيدليتي</h2>
+        <p>برنامج إدارة الصيدلية: مخزون وبيع وحسابات</p>
+        <a class="btn" href="https://rattil-app.github.io/rattil-updates/pharmacy-v3.apk" download>⬇ تنزيل صيدليتي</a>
+        <p class="meta">الإصدار 3.0 • لأندرويد</p>
+      </div>
+    </div>
 
     <div class="divider" aria-hidden="true"></div>
 
